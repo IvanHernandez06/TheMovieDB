@@ -1,0 +1,66 @@
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+        <style>
+            /* Asegura que el contenido ocupe toda la altura de la página */
+            html, body {
+                height: 100%;
+                display: flex;
+                flex-direction: column;
+            }
+
+            footer {
+                text-align: center;
+                padding: 10px 0;
+                background-color: #333;
+                color: white;
+                margin-top: auto; /* Asegura que el footer se quede al final */
+            }
+        </style>
+    </head>
+
+    <header>
+        <!-- Navbar con fondo negro y texto claro -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container-fluid">
+                <!-- Botón para menú en pantallas pequeñas -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Logo o nombre -->
+                <a class="navbar-brand" href="/Index">Inicio</a>
+
+                <!-- Contenido colapsable -->
+                <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+
+                    <!-- Aquí puedes agregar más elementos a la izquierda si lo deseas -->
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <!-- Otros elementos opcionales -->
+                    </ul>
+
+                    <!-- Botón de cerrar sesión alineado a la derecha -->
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/Usuario/Cargamasiva">Cerrar Sesión</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <body layout:fragment="body">
+        <div>TODO write content</div>
+    </body>
+    <footer>@TMDB</footer>
+</html>
